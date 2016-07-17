@@ -10,4 +10,4 @@ var spheroWS = spheroWebSocket({
 
 戻り値 : Object
 - [events](https://github.com/comozilla/sphero-websocket/wiki/API:-events) (EventEmitter)
-- spheroServer : SpheroServer。orb、clientの追加＆削除が可能
+- [spheroServer](https://github.com/comozilla/sphero-websocket/wiki/API:-spheroServer) : SpheroServer。orb、clientの追加＆削除が可能
