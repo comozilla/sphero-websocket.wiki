@@ -1,5 +1,3 @@
-## events
-
 ## events.on("command", callback)
 
 どれかの Client に対して、有効である command が送られ、実行された時に発生します。
