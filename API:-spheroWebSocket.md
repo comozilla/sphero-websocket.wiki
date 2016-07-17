@@ -1,6 +1,6 @@
 ## spheroWebSocket(config)
 
-```
+```js
 var spheroWebSocket = require("sphero-websocket");
 var spheroWS = spheroWebSocket({
   // config
