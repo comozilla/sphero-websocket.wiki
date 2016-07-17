@@ -53,5 +53,5 @@ boolean (コマンドが存在するか)
 ## orb.on("disconnect", callback)
 orb が disconnect された時に発生します。
 
-### callback の引数
+#### callback の引数
 なし
