@@ -1,7 +1,7 @@
 ここでは、Sphero.js の orb でなく、Orb クラスのインスタンスについて解説します。
 
 ## メソッド
-### orb.link(key)
+## orb.link(key)
 client と link します。
 
 #### 引数
@@ -10,7 +10,7 @@ client と link します。
 #### 戻り値
 なし
 
-### orb.unlink(key)
+## orb.unlink(key)
 client との link を解除します。
 
 #### 引数
@@ -23,7 +23,7 @@ client との link を解除します。
 指定した key が無効な場合、key に対する client と link されていない場合は、  
 エラーをスローします。
 
-### orb.command(name, args)
+## orb.command(name, args)
 `roll` などの command を実行します。
 
 #### 引数
@@ -34,10 +34,10 @@ client との link を解除します。
 なし
 
 #### 注意
-command が無効であると、エラーをスローします。
+command が無効であると、エラーをスローします。  
 command が有効かを調べるときは、hasCommand メソッドを使用してください。
 
-### orb.hasCommand(name)
+## orb.hasCommand(name)
 指定した name の command が存在するかを返します。
 
 #### 引数
@@ -46,8 +46,12 @@ command が有効かを調べるときは、hasCommand メソッドを使用し�
 #### 戻り値
 boolean (コマンドが存在するか)
 
-### orb.disconnect()
-外部からは使用しないでください。
+## orb.disconnect()
+外部からは使用しないでください。  
 外部から使用するときは、spheroServer.removeOrb を使用してください。
 
+## orb.on("disconnect", callback)
+orb が disconnect された時に発生します。
 
+### callback の引数
+なし
