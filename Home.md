@@ -14,8 +14,8 @@ $ npm install -g sphero-websocket
 $ sphero-websocket
 ```
 
-`sphero-websocket` コマンドが使えるようになり、それにより実行ができます。
-このとき、config は、カレントディレクトリにある `sphero-ws-config.js` が使用されます。
+`sphero-websocket` コマンドが使えるようになり、それにより実行ができます。  
+このとき、[config](https://github.com/comozilla/sphero-websocket/wiki/Config) は、カレントディレクトリにある `sphero-ws-config.js` が使用されます。
 
 ### 2. require して使う
 
@@ -30,5 +30,5 @@ var spheroWS = spheroWebSocket({
 });
 ```
 
-このときの config は、関数の引数が使用されます。
+このときの [config](https://github.com/comozilla/sphero-websocket/wiki/Config) は、関数の引数が使用されます。  
 また、この方法により、sphero-websocket の API を使用することが可能です。
