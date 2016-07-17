@@ -50,6 +50,32 @@ boolean (コマンドが存在するか)
 外部からは使用しないでください。  
 外部から使用するときは、spheroServer.removeOrb を使用してください。
 
+## orb.name [readonly]
+orbの名前
+
+#### 型
+string
+
+## orb.instance [readonly]
+Sphero.js の orb。
+command の実行などは、orb.command を使用してください。
+これは、`orb.instance.on` などで使用します。
+
+#### 型
+Sphero.js の orb
+
+## orb.port
+orb のシリアルポート
+
+#### 型
+string
+
+## orb.linkedClients
+orb に link されている client の一覧
+
+#### 型
+Array<Client>
+
 ## orb.on("disconnect", callback)
 orb が disconnect された時に発生します。
 
